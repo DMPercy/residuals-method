@@ -1,0 +1,112 @@
+Plastome region analysis: 146 regions, 11 taxa, 55 taxon pairs
+classes: {np.str_('spacer'): 63, np.str_('gene'): 62, np.str_('intron'): 19, np.str_('rRNA'): 2}
+
+=== k-mer:full
+median within-region r (substitutions vs distance) = 0.98; reference-curve R2 = 0.920
+region + pair effects explain 0.66 of residual variance (shuffled 0.03)
+effect vs gap fraction rho = +0.78; vs clustering rho = +0.46; genes vs non-coding p = 7.3e-14; genes: vs dN/dS rho = -0.01, vs length rho = -0.05
+anomalous at FDR 5%: 15; family-wise p < 0.05: 8
+ESD (upper): 6 outlier(s) [all six steps significant: may be more]: trnL-UAA_intron1 (z=+15.2), trnI-GAU_intron1 (z=+12.1), IGS_trnV-UAC-accD (z=+8.7), IGS_tRNA-Thr-psbD (z=+5.0), IGS_atpH-atpI (z=+4.8), IGS_tRNA-Phe-ndhJ (z=+4.1)
+ESD (two-sided): 6 outlier(s) [all six steps significant: may be more]: trnL-UAA_intron1 (z=+15.2), trnI-GAU_intron1 (z=+12.1), IGS_rrn5-trnR-ACG (z=-8.4), IGS_trnV-UAC-accD (z=+8.7), IGS_tRNA-Thr-psbD (z=+5.0), IGS_atpH-atpI (z=+4.8)
+two-stage, selected by dN/dS (genes, 3 highest + 3 lowest) (Bonferroni x6):
+   ycf2                     z= +3.94  p=0.0021  beyond gap+clustering p=0.0197  beyond dN/dS+length p=0.0001
+   ycf1                     z= +2.06  p=0.2774  beyond gap+clustering p=0.0502  beyond dN/dS+length p=0.2826
+   rpl2                     z= -0.80  p=1.0000  beyond gap+clustering p=0.9731  beyond dN/dS+length p=0.0650
+   psaC                     z= +0.93  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=0.0769
+   psbD                     z= -0.28  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   psbA                     z= -0.31  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+two-stage, selected by gap fraction (6 highest) (Bonferroni x6):
+   IGS_trnV-UAC-accD        z= +8.73  p=0.0000  beyond gap+clustering p=1.0000
+   IGS_tRNA-Phe-ndhJ        z= +4.13  p=0.0011  beyond gap+clustering p=0.1059
+   trnL-UAA_intron1         z=+15.17  p=0.0000  beyond gap+clustering p=0.0001
+   IGS_rpl32-tRNA-Leu       z= +3.55  p=0.0062  beyond gap+clustering p=1.0000
+   IGS_tRNA-Ser-trnG-UCC    z= +3.55  p=0.0062  beyond gap+clustering p=1.0000
+   IGS_tRNA-Thr-psbD        z= +5.01  p=0.0001  beyond gap+clustering p=1.0000
+
+=== k-mer:sub
+median within-region r (substitutions vs distance) = 0.99; reference-curve R2 = 0.987
+region + pair effects explain 0.34 of residual variance (shuffled 0.03)
+effect vs gap fraction rho = -0.46; vs clustering rho = -0.42; genes vs non-coding p = 5.3e-08; genes: vs dN/dS rho = -0.28, vs length rho = -0.52
+anomalous at FDR 5%: 3; family-wise p < 0.05: 2
+ESD (upper): 0 outlier(s): 
+ESD (two-sided): 6 outlier(s) [all six steps significant: may be more]: IGS_rrn5-trnR-ACG (z=-9.5), rps12 (z=-4.6), IGS_rps4-tRNA-Thr (z=-3.6), IGS_atpE-trnM-CAU (z=+3.4), IGS_tRNA-Leu-ndhB (z=-3.3), IGS_rpl33-rps18 (z=-3.0)
+two-stage, selected by dN/dS (genes, 3 highest + 3 lowest) (Bonferroni x6):
+   ycf2                     z= -2.78  p=0.0527  beyond gap+clustering p=0.0429  beyond dN/dS+length p=1.0000
+   ycf1                     z= -0.50  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=0.7727
+   rpl2                     z= -0.52  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   psaC                     z= +1.33  p=1.0000  beyond gap+clustering p=0.8780  beyond dN/dS+length p=1.0000
+   psbD                     z= +0.11  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   psbA                     z= +0.04  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+two-stage, selected by gap fraction (6 highest) (Bonferroni x6):
+   IGS_trnV-UAC-accD        z= -1.81  p=0.4760  beyond gap+clustering p=1.0000
+   IGS_tRNA-Phe-ndhJ        z= +0.46  p=1.0000  beyond gap+clustering p=1.0000
+   trnL-UAA_intron1         z= -0.79  p=1.0000  beyond gap+clustering p=1.0000
+   IGS_rpl32-tRNA-Leu       z= +1.10  p=1.0000  beyond gap+clustering p=0.5622
+   IGS_tRNA-Ser-trnG-UCC    z= -2.50  p=0.1020  beyond gap+clustering p=0.3694
+   IGS_tRNA-Thr-psbD        z= +0.11  p=1.0000  beyond gap+clustering p=1.0000
+
+=== DNABERT-2:full
+median within-region r (substitutions vs distance) = 0.90; reference-curve R2 = 0.864
+region + pair effects explain 0.56 of residual variance (shuffled 0.03)
+effect vs gap fraction rho = +0.66; vs clustering rho = +0.37; genes vs non-coding p = 8.6e-11; genes: vs dN/dS rho = +0.03, vs length rho = +0.04
+anomalous at FDR 5%: 6; family-wise p < 0.05: 4
+ESD (upper): 5 outlier(s): trnL-UAA_intron1 (z=+8.2), IGS_trnV-UAC-accD (z=+5.2), trnI-GAU_intron1 (z=+4.3), ycf2 (z=+3.9), IGS_tRNA-Thr-psbD (z=+3.8)
+ESD (two-sided): 6 outlier(s) [all six steps significant: may be more]: trnL-UAA_intron1 (z=+8.2), IGS_trnV-UAC-accD (z=+5.2), trnI-GAU_intron1 (z=+4.3), ycf2 (z=+3.9), rps12_intron (z=-3.6), IGS_tRNA-Thr-psbD (z=+3.8)
+two-stage, selected by dN/dS (genes, 3 highest + 3 lowest) (Bonferroni x6):
+   ycf2                     z= +3.91  p=0.0021  beyond gap+clustering p=0.0031  beyond dN/dS+length p=0.1881
+   ycf1                     z= +2.22  p=0.1953  beyond gap+clustering p=0.0756  beyond dN/dS+length p=1.0000
+   rpl2                     z= -0.47  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   psaC                     z= +0.22  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   psbD                     z= -1.27  p=1.0000  beyond gap+clustering p=0.4146  beyond dN/dS+length p=1.0000
+   psbA                     z= -0.12  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+two-stage, selected by gap fraction (6 highest) (Bonferroni x6):
+   IGS_trnV-UAC-accD        z= +5.24  p=0.0001  beyond gap+clustering p=1.0000
+   IGS_tRNA-Phe-ndhJ        z= +2.42  p=0.1229  beyond gap+clustering p=1.0000
+   trnL-UAA_intron1         z= +8.17  p=0.0000  beyond gap+clustering p=0.0021
+   IGS_rpl32-tRNA-Leu       z= +1.92  p=0.3735  beyond gap+clustering p=1.0000
+   IGS_tRNA-Ser-trnG-UCC    z= +2.08  p=0.2665  beyond gap+clustering p=1.0000
+   IGS_tRNA-Thr-psbD        z= +3.81  p=0.0028  beyond gap+clustering p=0.8422
+
+=== DNABERT-S:full
+median within-region r (substitutions vs distance) = 0.78; reference-curve R2 = 0.747
+region + pair effects explain 0.49 of residual variance (shuffled 0.03)
+effect vs gap fraction rho = +0.28; vs clustering rho = +0.14; genes vs non-coding p = 0.032; genes: vs dN/dS rho = -0.06, vs length rho = -0.05
+anomalous at FDR 5%: 0; family-wise p < 0.05: 0
+ESD (upper): 0 outlier(s): 
+ESD (two-sided): 0 outlier(s): 
+two-stage, selected by dN/dS (genes, 3 highest + 3 lowest) (Bonferroni x6):
+   ycf2                     z= +0.94  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   ycf1                     z= +1.15  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   rpl2                     z= -0.65  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   psaC                     z= +0.66  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   psbD                     z= +0.19  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   psbA                     z= -0.00  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+two-stage, selected by gap fraction (6 highest) (Bonferroni x6):
+   IGS_trnV-UAC-accD        z= +2.68  p=0.0684  beyond gap+clustering p=1.0000
+   IGS_tRNA-Phe-ndhJ        z= +1.06  p=1.0000  beyond gap+clustering p=1.0000
+   trnL-UAA_intron1         z= +3.83  p=0.0031  beyond gap+clustering p=0.1709
+   IGS_rpl32-tRNA-Leu       z= +0.18  p=1.0000  beyond gap+clustering p=1.0000
+   IGS_tRNA-Ser-trnG-UCC    z= +1.61  p=0.7072  beyond gap+clustering p=1.0000
+   IGS_tRNA-Thr-psbD        z= +0.58  p=1.0000  beyond gap+clustering p=1.0000
+
+=== DNABERT-S:sub
+median within-region r (substitutions vs distance) = 0.80; reference-curve R2 = 0.784
+region + pair effects explain 0.44 of residual variance (shuffled 0.03)
+effect vs gap fraction rho = -0.12; vs clustering rho = -0.14; genes vs non-coding p = 0.082; genes: vs dN/dS rho = -0.16, vs length rho = -0.13
+anomalous at FDR 5%: 0; family-wise p < 0.05: 0
+ESD (upper): 0 outlier(s): 
+ESD (two-sided): 0 outlier(s): 
+two-stage, selected by dN/dS (genes, 3 highest + 3 lowest) (Bonferroni x6):
+   ycf2                     z= -0.69  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   ycf1                     z= +0.16  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   rpl2                     z= -0.61  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   psaC                     z= +0.64  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   psbD                     z= +0.41  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+   psbA                     z= +0.19  p=1.0000  beyond gap+clustering p=1.0000  beyond dN/dS+length p=1.0000
+two-stage, selected by gap fraction (6 highest) (Bonferroni x6):
+   IGS_trnV-UAC-accD        z= +0.78  p=1.0000  beyond gap+clustering p=1.0000
+   IGS_tRNA-Phe-ndhJ        z= +0.00  p=1.0000  beyond gap+clustering p=1.0000
+   trnL-UAA_intron1         z= +2.03  p=0.3025  beyond gap+clustering p=0.9567
+   IGS_rpl32-tRNA-Leu       z= -0.67  p=1.0000  beyond gap+clustering p=1.0000
+   IGS_tRNA-Ser-trnG-UCC    z= -0.92  p=1.0000  beyond gap+clustering p=1.0000
+   IGS_tRNA-Thr-psbD        z= +0.27  p=1.0000  beyond gap+clustering p=1.0000
